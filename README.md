@@ -7,8 +7,17 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## String
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->

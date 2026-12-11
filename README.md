@@ -7,6 +7,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## String
 |  |
@@ -20,4 +21,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
+## Array
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->

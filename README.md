@@ -17,6 +17,7 @@ Posting the leetcode solutions here.
 | [0151-reverse-words-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Bit Manipulation
 |  |
 | ------- |

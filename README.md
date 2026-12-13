@@ -10,12 +10,14 @@ Posting the leetcode solutions here.
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## String
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Bit Manipulation
@@ -34,6 +36,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## Two Pointers
 |  |
 | ------- |

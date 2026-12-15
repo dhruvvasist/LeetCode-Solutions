@@ -10,6 +10,7 @@ Posting the leetcode solutions here.
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -38,6 +39,7 @@ Posting the leetcode solutions here.
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 ## Two Pointers
@@ -56,5 +58,6 @@ Posting the leetcode solutions here.
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->

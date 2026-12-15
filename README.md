@@ -12,6 +12,7 @@ Posting the leetcode solutions here.
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## String
 |  |
 | ------- |
@@ -51,4 +52,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->

@@ -14,6 +14,7 @@ Posting the leetcode solutions here.
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## String
 |  |
@@ -37,6 +38,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Simulation
 |  |
 | ------- |
@@ -65,4 +67,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Geometry
+|  |
+| ------- |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 <!---LeetCode Topics End-->

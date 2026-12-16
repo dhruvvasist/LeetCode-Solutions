@@ -23,6 +23,7 @@ Posting the leetcode solutions here.
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Bit Manipulation
 |  |
@@ -60,4 +61,8 @@ Posting the leetcode solutions here.
 | ------- |
 | [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
+## Greedy
+|  |
+| ------- |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 <!---LeetCode Topics End-->

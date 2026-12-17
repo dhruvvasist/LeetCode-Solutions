@@ -16,6 +16,7 @@ Posting the leetcode solutions here.
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## String
 |  |
@@ -27,6 +28,7 @@ Posting the leetcode solutions here.
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -42,6 +44,7 @@ Posting the leetcode solutions here.
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Simulation
 |  |
 | ------- |
@@ -83,4 +86,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
+## Matrix
+|  |
+| ------- |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 <!---LeetCode Topics End-->

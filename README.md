@@ -8,6 +8,7 @@ Posting the leetcode solutions here.
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0168-excel-sheet-column-title](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
@@ -24,6 +25,7 @@ Posting the leetcode solutions here.
 | ------- |
 | [0058-length-of-last-word](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0168-excel-sheet-column-title](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |

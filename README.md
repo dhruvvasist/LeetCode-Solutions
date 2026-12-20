@@ -44,6 +44,7 @@ Posting the leetcode solutions here.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
@@ -62,6 +63,7 @@ Posting the leetcode solutions here.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Floyd's Cycle Finding Algorithm

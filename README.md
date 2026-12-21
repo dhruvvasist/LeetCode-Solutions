@@ -48,6 +48,7 @@ Posting the leetcode solutions here.
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+| [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Simulation
 |  |
@@ -55,6 +56,7 @@ Posting the leetcode solutions here.
 | [0258-add-digits](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |

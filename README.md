@@ -47,6 +47,7 @@ Posting the leetcode solutions here.
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -68,6 +69,7 @@ Posting the leetcode solutions here.
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -93,6 +95,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Matrix
 |  |
 | ------- |

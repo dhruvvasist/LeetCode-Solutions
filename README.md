@@ -47,6 +47,7 @@ Posting the leetcode solutions here.
 | ------- |
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0128-longest-consecutive-sequence](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -70,6 +71,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -109,4 +111,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->

@@ -51,6 +51,7 @@ Posting the leetcode solutions here.
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |

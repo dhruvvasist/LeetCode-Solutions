@@ -46,6 +46,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -72,6 +73,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0268-missing-number) |

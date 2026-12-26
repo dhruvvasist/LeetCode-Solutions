@@ -7,6 +7,7 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
@@ -41,6 +42,7 @@ Posting the leetcode solutions here.
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Array
 |  |

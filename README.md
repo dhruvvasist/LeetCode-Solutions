@@ -21,6 +21,7 @@ Posting the leetcode solutions here.
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
+| [3894-traffic-signal-color](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@ Posting the leetcode solutions here.
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [3894-traffic-signal-color](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -65,6 +67,7 @@ Posting the leetcode solutions here.
 | [0412-fizz-buzz](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |

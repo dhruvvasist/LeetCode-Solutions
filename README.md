@@ -33,6 +33,7 @@ Posting the leetcode solutions here.
 | [0434-number-of-segments-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [3894-traffic-signal-color](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation

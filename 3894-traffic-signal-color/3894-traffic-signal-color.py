@@ -1,5 +1,6 @@
 class Solution:
     def trafficSignal(self, timer: int) -> str:
+        # can we use match case here?
         if timer == 0:
             return "Green"
         if timer == 30:

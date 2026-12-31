@@ -19,6 +19,7 @@ Posting the leetcode solutions here.
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [2396-strictly-palindromic-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
 | [3894-traffic-signal-color](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
@@ -76,6 +77,7 @@ Posting the leetcode solutions here.
 | [0151-reverse-words-in-a-string](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [2396-strictly-palindromic-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -130,4 +132,8 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->

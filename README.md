@@ -60,6 +60,7 @@ Posting the leetcode solutions here.
 | [0287-find-the-duplicate-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1929-concatenation-of-array](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -132,8 +133,13 @@ Posting the leetcode solutions here.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Brainteaser
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/dhruvvasist/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
